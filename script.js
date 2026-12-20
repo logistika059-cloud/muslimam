@@ -3,7 +3,7 @@
    ===================================================== */
 var MUSIC_START_SECONDS = 0;   // musiqa fayli allaqachon 00:30 dan kesilgan. To'liq qo'shiq qo'ysangiz: 30
 var MUSIC_VOLUME = 0.75;       // 0 dan 1 gacha
-var VIDEO_SRC = "media/muslima-video.mp4";
+var VIDEO_SRC = "muslima-video.mp4";
 var LETTER_TEXT =
   "Ba'zan inson ichidagi gaplarini aytishga so'z topolmaydi. Men ham sizga aytmoqchi bo'lganlarimni shu sahifalarga joyladim.\n\n" +
   "Bu yerda katta va'dalar yo'q. Faqat siz haqingizda o'ylaganimda yuragimda paydo bo'ladigan iliq his bor.\n\n" +
