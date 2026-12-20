@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muslima — yuragimdan</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Rasm (atirgul) — bir marta e'lon qilinadi, hamma joyda ishlatiladi -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="rg" cx="50%" cy="60%" r="65%"><stop offset="0" stop-color="#d9788f"/><stop offset=".55" stop-color="#f1b4c0"/><stop offset="1" stop-color="#fbe3e7"/></radialGradient>
+    <linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b4c6ae"/><stop offset="1" stop-color="#7f9b7d"/></linearGradient>
+    <symbol id="rose" viewBox="0 0 200 200">
+      <path d="M100 150C60 150 30 128 20 100C58 98 88 114 100 150Z" fill="url(#lf)"/>
+      <path d="M100 150C140 150 170 128 180 100C142 98 112 114 100 150Z" fill="url(#lf)"/>
+      <g transform="translate(0 6)" fill="url(#rg)" stroke="#c25d78" stroke-opacity=".28">
+        <path id="po" d="M100 104C34 98 22 36 100 24C178 36 166 98 100 104Z"/>
+        <use href="#po" transform="rotate(72 100 104)"/><use href="#po" transform="rotate(144 100 104)"/>
+        <use href="#po" transform="rotate(216 100 104)"/><use href="#po" transform="rotate(288 100 104)"/>
+        <path id="pm" d="M100 104C52 98 46 52 100 44C154 52 148 98 100 104Z"/>
+        <use href="#pm" transform="rotate(36 100 104)"/><use href="#pm" transform="rotate(108 100 104)"/>
+        <use href="#pm" transform="rotate(180 100 104)"/><use href="#pm" transform="rotate(252 100 104)"/>
+        <circle cx="100" cy="100" r="26" fill="#f1b4c0"/>
+        <g fill="none" stroke="#c25d78" stroke-opacity=".6" stroke-width="1.6" stroke-linecap="round">
+          <path d="M80 102a20 20 0 1 1 20 20"/><path d="M88 100a12 12 0 1 1 12 12"/><path d="M95 100a5 5 0 1 1 5 5"/>
+        </g>
+      </g>
+    </symbol>
+    <linearGradient id="dv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f3e6e9"/></linearGradient>
+  </defs>
+</svg>
+
+<!-- Fon: har sahifa uchun alohida rang -->
+<div id="bg">
+  <div class="bgl" style="background:radial-gradient(120% 90% at 50% 10%,#fffaf2,#f8e6df 55%,#f3d3d6)"></div>
+  <div class="bgl" style="background:linear-gradient(160deg,#fffaf4,#fbeee6 50%,#f6dcdc)"></div>
+  <div class="bgl" style="background:linear-gradient(200deg,#fdf3f4,#fbf5ea 55%,#f4e6cf)"></div>
+  <div class="bgl" style="background:radial-gradient(100% 80% at 50% 0%,#fff7ee,#f6e2d8 60%,#ecc9c9)"></div>
+  <div class="bgl" style="background:radial-gradient(90% 70% at 50% 40%,#3a1c28,#160a11)"></div>
+  <div class="bgl" style="background:linear-gradient(180deg,#fffaf3,#f9e9e2 60%,#f1d6d4)"></div>
+  <div class="bgl" style="background:linear-gradient(170deg,#fdeff1,#fbf2e8 50%,#f6dfdb)"></div>
+  <div class="bgl" style="background:linear-gradient(190deg,#fffaf4,#f9ebe4 55%,#f3dcdc)"></div>
+  <div class="bgl" style="background:radial-gradient(110% 90% at 50% 100%,#6a3045,#3a1a28 45%,#1f0e17)"></div>
+  <div class="bgl" style="background:linear-gradient(180deg,#f8c9d4,#fbdcd8 38%,#fdeedd 72%,#fff8ee)"></div>
+</div>
+<div id="fx" aria-hidden="true"></div>
+
+<!-- Doimiy musiqa: sahifalar almashganda yo'qolmaydi -->
+<audio id="bgm" src="media/background-music.mp3" loop preload="auto" playsinline></audio>
+
+<header id="top">
+  <span id="count">1 / 10</span>
+  <button id="mbtn" type="button" aria-label="Musiqani yoqish/o'chirish"><span class="mi">♪</span><span class="eq"><i></i><i></i><i></i><i></i></span></button>
+</header>
+
+<main id="stage">
+
+<!-- ================= 1-SAHIFA ================= -->
+<section class="page" id="p0"><div class="in center">
+  <div class="ring rv" style="--d:.2">♡</div>
+  <h1 class="big gold rv" style="--d:.5">Muslima...</h1>
+  <p class="lead rv" style="--d:1.4">Bu sahifani shunchaki tayyorlamadim. Har bir sahifasida sizga aytmoqchi bo'lgan gaplarim bor.</p>
+  <button id="start" class="btn rv" style="--d:2" type="button">Sayohatni boshlash</button>
+</div></section>
+
+<!-- ================= 2-SAHIFA ================= -->
+<section class="page" id="p1"><div class="in edit">
+  <svg class="rose deco r-tr rv" style="--d:.6"><use href="#rose"/></svg>
+  <h2 class="rv" style="--d:.2">Ba'zi insonlar boshqacha bo'ladi...</h2>
+  <p class="serif rv" style="--d:1">Ba'zi insonlar o'zlari sezmagan holda boshqalar uchun alohida bo'lib qoladi. Ular na ovoz chiqarib gapirishadi, na o'zlarini ko'rsatishadi. Shunchaki oddiy bir kuni hayotingizga kirib keladi-yu, kayfiyatingiz yengillashganini keyin payqaysiz.</p>
+  <p class="serif rv" style="--d:2">Bunday insonlarning yonida vaqt boshqacha o'tadi. Gaplar oddiy, ammo yurakka yaqin bo'ladi. Siz men uchun aynan shunday insonsiz.</p>
+</div></section>
+
+<!-- ================= 3-SAHIFA ================= -->
+<section class="page" id="p2"><div class="in wide">
+  <h2 class="center rv" style="--d:.2">Sizdagi go'zal fazilatlar...</h2>
+  <div class="cards">
+    <div class="card glass rv" style="--d:.7"><b>♡</b><div><h3>Samimiyligingiz</h3><p>Gapingizda yasamalik yo'q. Siz bilan suhbatlashganda o'zimni erkin va tinch his qilaman.</p></div></div>
+    <div class="card glass rv" style="--d:.9"><b>❀</b><div><h3>Mehribonligingiz</h3><p>Kichik e'tiboringiz, bir og'iz iliq so'zingiz ham ko'ngilga yorug'lik olib kiradi.</p></div></div>
+    <div class="card glass rv" style="--d:1.1"><b>☺</b><div><h3>Tabassumingiz</h3><p>Tabassumingiz kayfiyatni yengil qiladi. Atrofingizdagilar buni albatta sezadi.</p></div></div>
+    <div class="card glass rv" style="--d:1.3"><b>✦</b><div><h3>Vazminligingiz</h3><p>Shoshmasdan, o'ylab gapirasiz. Bunday fazilat hozir kam uchraydi.</p></div></div>
+    <div class="card glass rv" style="--d:1.5"><b>☀</b><div><h3>Odobingiz</h3><p>Odamlarga hurmat bilan munosabatda bo'lishingiz sizni yanada go'zal ko'rsatadi.</p></div></div>
+    <div class="card glass rv" style="--d:1.7"><b>✧</b><div><h3>Ichki nuringiz</h3><p>Tashqi ko'rinishdan ham ko'proq, siz bilan bog'liq oddiy lahzalar yodimda qoladi.</p></div></div>
+  </div>
+</div></section>
+
+<!-- ================= 4-SAHIFA ================= -->
+<section class="page" id="p3"><div class="in center">
+  <h2 class="rv" style="--d:.2">Yuragimdagi gaplar...</h2>
+  <button id="env" class="env" type="button" aria-label="Konvertni ochish">
+    <span class="e-back"></span><span class="e-letter"></span><span class="e-front"></span><span class="e-flap"></span><span class="e-seal">♥</span>
+  </button>
+  <p id="envhint" class="hint">Konvertni bosing</p>
+  <div id="paper" class="paper">
+    <p id="ptext"></p>
+    <p id="psign" class="sign">Samimiy hurmat bilan</p>
+  </div>
+</div></section>
+
+<!-- ================= 5-SAHIFA (VIDEO) ================= -->
+<section class="page dk" id="p4"><div class="in center">
+  <h2 class="rv" style="--d:.2">Sizga alohida...</h2>
+  <div id="vframe" class="vframe loading">
+    <video id="vid" playsinline preload="auto" controls controlslist="nodownload" poster="media/muslima-poster.jpg"></video>
+    <div class="ov o-load"><div class="spin"></div><p>Video yuklanmoqda...</p></div>
+    <div class="ov o-block"><button id="vplay" class="btn" type="button">▶ Videoni boshlash</button></div>
+    <div class="ov o-end"><button id="vnext" class="btn" type="button">Davom etish</button><button id="vagain" class="ghost" type="button">↻ Qayta ko'rish</button></div>
+    <div class="ov o-miss"><svg class="rose" style="width:80px;height:80px"><use href="#rose"/></svg><p class="serif">Bu yerda sizning videongiz paydo bo'ladi</p><small>Videoni media/muslima-video.mp4 joyiga qo'ying.</small><button id="vnext2" class="btn" type="button">Davom etish</button></div>
+  </div>
+</div></section>
+
+<!-- ================= 6-SAHIFA ================= -->
+<section class="page" id="p5"><div class="in center">
+  <h2 class="big2 gold rv" style="--d:.2">Yana bir gapim bor...</h2>
+  <span class="line"></span>
+  <p class="words">Ba'zan eng muhim gaplar eng oddiy so'zlar bilan aytiladi. Men esa ularni oddiy, ammo ichimdan chiqqanicha aytishni xohladim.</p>
+</div></section>
+
+<!-- ================= 7-SAHIFA ================= -->
+<section class="page" id="p6"><div class="in center">
+  <h2 class="rv" style="--d:.2">Doim baxtli bo'ling...</h2>
+  <p class="serif rv" style="--d:1">Sizga chin dildan baxt tilayman. Ko'nglingiz doim xotirjam, kunlaringiz yorug', yo'llaringiz ochiq bo'lsin. Orzu qilganlaringizga shoshilmasdan, o'z vaqtida erishing.</p>
+  <div class="wishes">
+    <div class="glass rv" style="--d:1.7"><b>♡</b><h3>Baxt</h3><p>Yuzingizdan tabassum ketmasin</p></div>
+    <div class="glass rv" style="--d:1.9"><b>✦</b><h3>Tinchlik</h3><p>Ko'nglingiz doim xotirjam bo'lsin</p></div>
+    <div class="glass rv" style="--d:2.1"><b>✧</b><h3>Muvaffaqiyat</h3><p>Har bir maqsadingiz amalga oshsin</p></div>
+    <div class="glass rv" style="--d:2.3"><b>☀</b><h3>Go'zal kunlar</h3><p>Har kuningiz yorug' va mehrga boy bo'lsin</p></div>
+  </div>
+</div></section>
+
+<!-- ================= 8-SAHIFA ================= -->
+<section class="page" id="p7"><div class="in center">
+  <h2 class="rv" style="--d:.2">Sizga bir savolim bor...</h2>
+  <div id="qbox" class="qbox rv" style="--d:.8"></div>
+</div></section>
+
+<!-- ================= 9-SAHIFA ================= -->
+<section class="page dk" id="p8"><div class="in center">
+  <h2 class="big2 gold rv" style="--d:.3">Eng samimiy iqrorim...</h2>
+  <p class="cl rv" style="--d:1.6">Men sizga bo'lgan hislarimni yashirmoqchi emasman.</p>
+  <p class="cl key gold rv" style="--d:3.8">Sizni yaxshi ko'raman.</p>
+  <p class="cl rv" style="--d:6">Buni aytishimdan maqsad sizdan biror javob talab qilish emas.</p>
+  <p class="cl rv" style="--d:8.2">Shunchaki qalbimdagi gaplarni bilishingizni istadim.</p>
+  <p class="cl rv" style="--d:10.4">Sizning hislaringiz va qaroringiz men uchun ham muhim.</p>
+  <div class="heart rv" style="--d:12.6">♥</div>
+  <i class="bar t"></i><i class="bar b"></i>
+</div></section>
+
+<!-- ================= 10-SAHIFA ================= -->
+<section class="page" id="p9"><div class="in center">
+  <div class="dove">
+    <svg viewBox="0 0 300 220" overflow="visible">
+      <g class="wing wb"><path d="M168 108C150 64 112 30 54 14C72 34 82 48 88 62C72 52 54 46 34 48C62 64 80 78 92 96C82 90 70 88 58 90C92 108 130 114 168 108Z" fill="#fbeaee" stroke="#e7c9d2"/></g>
+      <path d="M204 72C212 58 236 58 240 76C242 90 228 100 214 106C200 128 160 148 118 150L40 164C58 150 72 144 86 138L22 142C62 130 98 122 124 108C154 90 182 84 204 72Z" fill="url(#dv)" stroke="#ecd3da"/>
+      <g class="wing wf"><path d="M170 114C158 72 126 40 76 24C92 42 100 54 104 66C90 58 74 54 58 56C82 70 98 84 108 100C100 96 90 94 80 96C108 112 140 120 170 114Z" fill="#fff" stroke="#e7c9d2"/></g>
+      <path d="M238 74L258 82L238 88Z" fill="#d9bd7c"/><circle cx="226" cy="74" r="2.6" fill="#4a2231"/>
+    </svg>
+  </div>
+  <h1 class="end gold rv" style="--d:2.2">Muslima, hayotingiz doimo go'zal lahzalarga boy bo'lsin.</h1>
+  <p class="lead rv" style="--d:3.4">Bu kichik sahifalar sizga tabassum ulashgan bo'lsa, men uchun shu ham katta quvonch.</p>
+  <button id="again" class="btn rv" style="--d:4.4" type="button">Yana bir bor ko'rish</button>
+</div></section>
+
+</main>
+
+<nav id="nav">
+  <button id="back" class="navb" type="button" aria-label="Ortga">‹ <span>Ortga</span></button>
+  <div id="dots"></div>
+  <button id="next" class="navb" type="button" aria-label="Keyingisi"><span>Keyingisi</span> ›</button>
+</nav>
+<div id="fade"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
